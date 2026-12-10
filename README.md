@@ -53,10 +53,10 @@ Graduate Research Associate at NUST MISIS (2024 to 2026), AI-driven infrastructu
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Schema checks aren&#39;t value checks: data tests that catch real bugs](https://iahsanmustafa.com/blog/schema-checks-arent-value-checks)
+- [Tile by ground, not by pixels: running YOLO on drone orthophotos](https://iahsanmustafa.com/blog/gsd-adaptive-tiling-orthophotos)
 - [The CDC trap: when a replication slot fills your primary](https://iahsanmustafa.com/blog/postgres-replication-slot-disk)
 - [How I built this site: content in git, a chat on Telegram](https://iahsanmustafa.com/blog/how-i-built-this-site)
-- [Keep state out of the prompt: a state machine for a Telegram bot](https://iahsanmustafa.com/blog/state-machine-telegram-bot-n8n)
-- [Streaming financial transactions with CDC, Kafka and Spark](https://iahsanmustafa.com/blog/financial-cdc-streaming-pipeline)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
